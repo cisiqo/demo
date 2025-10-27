@@ -7,7 +7,14 @@ To start your Phoenix server:
 
 Now you can visit [`localhost:4000`](http://localhost:4000) from your browser.
 
+Demo test account: admin@test.com/000000000000
+
 Ready to run in production? Please [check our deployment guides](https://hexdocs.pm/phoenix/deployment.html).
+
+
+# Demo Screenshot
+
+![项目截图](assets/demo.png)
 
 ## Learn more
 
